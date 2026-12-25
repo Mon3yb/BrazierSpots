@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Brazier Spots
+## Notes: Shows where the Brazier of Invocation works: in its tooltip, and when you enter one of those dungeons.
+## Version: 0.1.3
+## Author: Mon3yb
+## IconTexture: Interface\Icons\INV_Torch_Lit
+## Category: Tooltip
+
+BrazierSpots.lua
