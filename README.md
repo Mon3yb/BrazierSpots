@@ -7,6 +7,14 @@ A small addon for World of Warcraft: Forever that shows where the **Brazier of I
 
 You get the message once per run: it stays quiet after a `/reload`, and when you come back within 15 minutes, unless you reset the dungeon.
 
+The list in the tooltip:
+
+![Tooltip list with the five dungeons, rooms and bosses](images/tooltip.png)
+
+The banner:
+
+![Banner: Scholomance: Ras Frostwhisper's room summons Kormok](images/banner.png)
+
 ## Spots
 
 | Dungeon | Room | Boss |
@@ -31,6 +39,10 @@ Lower and Upper Blackrock Spire are the same instance to the game, so the messag
 | --- | --- |
 | `/brazier` | In one of these dungeons: shows its message again. Anywhere else: lists all spots in chat. |
 | `/brazier test` | Shows the Scholomance message as an example. |
+
+`/brazier` outside these dungeons:
+
+![Chat list of all five spots](images/chat.png)
 
 The addon has no settings and saves nothing. Its text is English only.
 
